@@ -30,7 +30,7 @@ Math modules are distinguished by the math operations they can perform. `mathMod
 
 The fog for biomes is set in identifiers. To set the fog you need to set "path", "namespace" and "priority". As well as the state in which the player must be in order to receive the fog. Only the item with the highest priority is executed if several elements match.
 
-`
+```
   "identifiers": [
     {
       "path": "the_nether",
@@ -40,5 +40,5 @@ The fog for biomes is set in identifiers. To set the fog you need to set "path",
       "LAVA": {}
     },
   ]
-`
+```
 
