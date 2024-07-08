@@ -38,7 +38,7 @@ The fog for biomes is set in identifiers. To set the fog you need to set "path",
       "priority": 1,
       "NONE": {},
       "LAVA": {}
-    },
+    }
   ]
 ```
 
