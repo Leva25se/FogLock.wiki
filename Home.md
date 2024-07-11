@@ -15,6 +15,7 @@ To set the time in which the values will change each other. The time is set in m
 ### colors and distance
 Color and distance in minecraft is a float. You can use either a string or a number (float) for customization
 Fog color in minecraft are color (rgb) values divided by 255. The distance in minecraft is the distance in blocks from the player.
+Alpha in Minecraft takes values from 0 (completely transparent) to 1 (fog is not completely transparent).
 
 Values can be specified using a number or a string (number) and, when using mathModule, also using placeholders (`{vieDistance}` `{thickFog}` `{underwaterVisibility}` `{value}`).
 
